@@ -58,15 +58,12 @@ Pilih menu:
 ## Hasil Output
 
 ![SS 1](output.png)
+![SS 2](output.png)
+![SS 3](output.png)
+![SS 4](output.png)
 
-## Struktur File
-
-- `main.c` : Berisi seluruh kode sumber program.
-- `README.md` : Berisi penjelasan dan panduan penggunaan program ini.
-- `flowchart.png` : Berisi diagram alur jalannya program.
-- `use-case.png` : Berisi diagram use case interaksi antara admin dengan sistem.
-- Desain antarmuka program dirancang terlebih dahulu menggunakan Figma.
-
+## Diagram use case
+![
 ## Dibuat Oleh
 
 Nama: Fathan Musyaffa Al-Ziqri
