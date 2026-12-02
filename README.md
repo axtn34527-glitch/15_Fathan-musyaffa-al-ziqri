@@ -55,6 +55,10 @@ Setelah berhasil login, Anda akan masuk ke Menu Utama. Silakan pilih menu dengan
 0. Keluar
 Pilih menu: 
 
+## Hasil Output
+
+![SS 1](output.png)
+
 ## Struktur File
 
 - `main.c` : Berisi seluruh kode sumber program.
