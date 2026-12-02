@@ -1,4 +1,8 @@
 # 📚 Perpustakaan Mini
+
+##Dekripsi perpus mini
+Aplikasi Perpustakaan Mini adalah aplikasi berbasis console yang dibuat menggunakan Bahasa Pemrograman C untuk membantu petugas perpustakaan dalam mengelola data buku secara sederhana dan terstruktur. Aplikasi ini memiliki 6 fitur utama, yaitu tambah data buku, tampilkan data buku, ubah data buku, hapus data buku, peminjaman buku, dan pengembalian buku, dengan sistem status buku "Tersedia" dan "Dipinjam" untuk mencegah buku yang sedang dipinjam terhapus atau dipinjam dua kali.
+
 ## Fitur Program
 
 1. **Login Admin:** Sistem keamanan sederhana agar hanya admin yang dapat mengakses program.
