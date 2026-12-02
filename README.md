@@ -44,6 +44,17 @@ Setelah berhasil login, Anda akan masuk ke Menu Utama. Silakan pilih menu dengan
 - Angka 6 untuk mengembalikan buku
 - Angka 0 untuk keluar dari program
 
+## Mock Up
+ PERPUSTAKAAN MINI
+1. Tambah Data Buku
+2. Tampilkan Data Buku
+3. Ubah Data Buku
+4. Hapus Data Buku
+5. Peminjaman Buku
+6. Pengembalian Buku
+0. Keluar
+Pilih menu: 
+
 ## Struktur File
 
 - `main.c` : Berisi seluruh kode sumber program.
