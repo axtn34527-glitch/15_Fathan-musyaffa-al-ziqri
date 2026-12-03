@@ -57,10 +57,10 @@ Pilih menu:
 
 ## Hasil Output
 
-![SS 1](output.png)
-![SS 2](output.png)
-![SS 3](output.png)
-![SS 4](output.png)
+![hasil output1](ss1.png)
+![hasil output2](ss2.png)
+![hasil output3](ss3.png)
+![hasil output4](ss4.png)
 
 ## Diagram use case
 ![use case.drawio](draw.io)
