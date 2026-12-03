@@ -55,12 +55,18 @@ Setelah berhasil login, Anda akan masuk ke Menu Utama. Silakan pilih menu dengan
 0. Keluar
 Pilih menu: 
 
-## Hasil Output
+## Mockup
 
-![hasil output1](ss1.png)
-![hasil output2](ss2.png)
-![hasil output3](ss3.png)
-![hasil output4](ss4.png)
+### 1. Menu Utama
+![Menu Utama](mockup1.png)
+
+### 2. Daftar Buku
+![Daftar Buku](mockup2.png)
+
+### 3. Peminjaman & Pengembalian Buku
+![Peminjaman dan Pengembalian](mockup3.png)
+
+
 
 ## Diagram use case
 [Lihat Diagram Use Case di sini](usecase.drawio)
