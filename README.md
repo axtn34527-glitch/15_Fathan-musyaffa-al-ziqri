@@ -63,7 +63,7 @@ Pilih menu:
 ![hasil output4](ss4.png)
 
 ## Diagram use case
-![use case.drawio](draw.io)
+[Lihat Diagram Use Case di sini](usecase.drawio)
 ## Dibuat Oleh
 
 Nama: Fathan Musyaffa Al-Ziqri
