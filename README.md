@@ -44,7 +44,7 @@ Setelah berhasil login, Anda akan masuk ke Menu Utama. Silakan pilih menu dengan
 - Angka 6 untuk mengembalikan buku
 - Angka 0 untuk keluar dari program
 
-## Mock Up
+## Contoh Output
  PERPUSTAKAAN MINI
 1. Tambah Data Buku
 2. Tampilkan Data Buku
