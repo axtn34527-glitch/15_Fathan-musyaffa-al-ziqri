@@ -75,3 +75,5 @@ Pilih menu:
 Nama: Fathan Musyaffa Al-Ziqri
 No Abs :15
 Kelas: X-Pplg
+
+##Hasil codingan, figma, flowchart & use case ada di file
